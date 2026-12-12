@@ -1,6 +1,8 @@
-# BiSPM v1.0.0 — saved-output reproducibility
+# BiSPM v1.0.1 — saved-output reproducibility
 
-This version combines the verified prediction reconstruction and descriptive analysis extension. It adds citation metadata, licensing, a single set of entry instructions and release-wide checksums. No scientific data, scripts or thresholds changed relative to source commit 968b356ef0a51babd1d28b44bcafa5379849ec4b.
+Patch 1.0.1 changes the citation license field to a single software license for Zenodo compatibility and updates version references and checksums. The data license remains CC BY 4.0. Scientific files are identical to v1.0.0.
+
+The initial release combines the verified prediction reconstruction and descriptive analysis extension. It adds citation metadata, licensing, a single set of entry instructions and release-wide checksums. No scientific data, scripts or thresholds changed relative to source commit 968b356ef0a51babd1d28b44bcafa5379849ec4b.
 
 The original fit stopped on a convergence warning. The reported predictions come from the approved numerical recovery with a raised iteration limit. The 68.74% retention result remains below the 70% criterion.
 
