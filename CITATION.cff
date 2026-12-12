@@ -6,11 +6,10 @@ authors:
   - family-names: Sadri
     given-names: Behzad
     affiliation: "Independent researcher, Montreal, Canada"
-version: "1.0.0"
+version: "1.0.1"
 repository-code: "https://github.com/SadriResearch/BiSPM"
-license:
-  - MIT
-  - CC-BY-4.0
+license: "MIT"
+abstract: "Software for reconstructing model recovery statistics from saved predictions. The software is licensed under MIT. The simulated data, results and standalone documentation are licensed separately under CC BY 4.0; see release/DATA_LICENSE.md."
 keywords:
   - associative interference
   - model recovery

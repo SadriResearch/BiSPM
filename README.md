@@ -1,6 +1,6 @@
 # BiSPM: Evaluating behavioral probes for model recovery in associative interference
 
-**Behzad Sadri** · Independent researcher, Montreal, Canada · Version 1.0.0
+**Behzad Sadri** · Independent researcher, Montreal, Canada · Version 1.0.1
 
 Can three behavioral probes distinguish seven simulated mechanisms of associative interference? The joint predictor retained **68.74%** of the benchmark's improvement over standard observations. It **missed the prespecified 70% point criterion**, despite reducing log loss by 43.64% relative to standard observations.
 
@@ -52,6 +52,6 @@ Each mode contains 256 base draws × 7 model families × 10 repeats = 17,920 dat
 
 ## Citation and reuse
 
-Sadri, B. BiSPM: Evaluating behavioral probes for model recovery in associative interference (version 1.0.0). Research software and simulated data. See [CITATION.cff](CITATION.cff).
+Sadri, B. BiSPM: Evaluating behavioral probes for model recovery in associative interference (version 1.0.1). Research software and simulated data. See [CITATION.cff](CITATION.cff).
 
 Original software is licensed under [MIT](LICENSE). Simulated data, results and documentation are licensed under [CC BY 4.0](release/DATA_LICENSE.md). See the data license for file boundaries and attribution.
