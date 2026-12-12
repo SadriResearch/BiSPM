@@ -1,30 +1,57 @@
 # BiSPM: Evaluating behavioral probes for model recovery in associative interference
 
-Behzad Sadri · Research companion · Prediction reconstruction, version 0.1
+**Behzad Sadri** · Independent researcher, Montreal, Canada · Version 1.0.0
 
-This repository checks how well behavioral summaries distinguish seven simulated model families. It includes saved predictions for 17,920 heterogeneous datasets and 17,920 homogeneous datasets. It does not contain human participant records.
+Can three behavioral probes distinguish seven simulated mechanisms of associative interference? The joint predictor retained **68.74%** of the benchmark's improvement over standard observations. It **missed the prespecified 70% point criterion**, despite reducing log loss by 43.64% relative to standard observations.
 
-## Quick start
+This research companion reconstructs results from saved out-of-fold predictions. It includes simulated data only. It does not regenerate the simulations, refit classifiers or identify a mechanism in human participants.
 
-From the extracted folder, with Python 3 and NumPy installed:
+## Reproduce the results
+
+Download and extract the repository. From its root, use Python 3 with NumPy installed. The saved-output workflow was tested on Python 3.12.16 and NumPy 2.3.5. For a fresh environment on macOS or Linux:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install numpy==2.3.5
+```
+
+Run in order:
 
 ```sh
 python3 verify.py
 python3 reproduce.py
+python3 extension/audit.py
 ```
 
-The first command checks file integrity. The second reconstructs scores from predictions without training or network access. See expected.txt for reference output. For scientific environment pins see frozen/requirements.lock.
+1. Verify the release and historical draft hashes. If a hash fails, use a fresh download before proceeding.
+2. Reconstruct log losses, accuracies, confusion counts, retention intervals and ablations. Compare with [expected.txt](expected.txt); small rounding differences are possible.
+3. Replay both descriptive analyses. Keep `extension/records.zip` compressed and allow 1 GB of free temporary space. Expect “postgate analysis matched” and “regions analysis matched”. See [analysis details](extension/README.md).
 
-## Interpretation
+After dependency installation the three commands run offline. Use the root commands above; the separate historical scripts are not standalone entry points.
 
-The primary joint predictor reduced log loss by 43.64% and retained 68.74% of the benchmark gain (conditional 95% interval 64.03–72.89%). It missed the specified 70% point criterion. The homogeneous sensitivity analysis does not replace the primary result. No human mechanism is inferred.
+## Primary results
 
-## Scope and provenance
+| Predictor | Mean log loss | Accuracy |
+| --- | ---: | ---: |
+| Standard | 0.955386 | 63.51% |
+| Joint (S, D, C10) | 0.538495 | 75.94% |
+| Behavioral benchmark | 0.348939 | 81.72% |
 
-The original 33 files are preserved. The historical README is now original/README.md; DRAFT_SHA256.json refers to its previous location. SHA256.json covers this release except itself. The historical scripts outside the quick start depend on additional files. This is not the complete simulator or a refitting workflow. No release license has been assigned.
+The relative reduction R divides the standard-to-joint loss difference by standard loss. Retention K divides that same difference by the standard-to-benchmark loss difference. The conditional 95% bootstrap interval for K was 64.03–72.89%. The decision used the point estimate. Homogeneous sensitivity K was 64.68%; it does not replace the primary heterogeneous result.
 
+Each mode contains 256 base draws × 7 model families × 10 repeats = 17,920 datasets. The 5,000 paired bootstrap samples resample whole base draws with all classes and repeats together, holding predictions fixed. Seeds: 505003 for retention and 20261011 for ablation intervals. Post-gate and region analyses are exploratory.
 
-source/{heterogeneous,homogeneous}: primary and sensitivity sets. Each predictions.npz array has 17,920 rows aligned to ROW_KEYS.json [model, shared draw, repeat] and seven probability columns ordered by frozen/config.json models. FOLDS_USED maps canonical draw to outer test fold. Confusion matrices have true classes in rows. MODE_COMPLETE records upstream hashes including files outside this subset. RESULT contains the original decision. The package manifest covers included files only.
-reproduce.py checks upstream prediction, key, fold and score hashes, complete keys, probabilities, losses and retention intervals. For each feature set it reports loss then accuracy. The 5,000 paired draws resample canonical groups (all classes and repeats together); seed 505003 for retention and broader comparisons, 20261011 for leave-one-family-out intervals. SD omits C10, SC10 omits D, DC10 omits S. Predictions are fixed, not refitted. The logistic-only broader and nonlinear joint comparisons are descriptive; they never replace the primary rule.
-postgate/ANALYSIS.json records benchmark choices under modes → mode → choices → benchmark. regions/ANALYSIS.json contains aggregate results only. display/ provides plotting data and tables. The historical scripts in these folders require the original directory layouts and additional inputs and are provided for inspection only. frozen/ and recovery_source/ contain selected source snapshots, not executable end-to-end packages. Do not substitute the original evaluator for the numerical recovery implementation.
+## File guide
 
+- [source](source): predictions, row keys, fold assignments and results by mode. Row keys are [model, shared draw, repeat]. Probability columns follow the model order in [config.json](frozen/config.json). Confusion matrices have true classes in rows. SD omits C10, SC10 omits D and DC10 omits S.
+- [display](display): table and figure data. [postgate](postgate) and [regions](regions): reference analyses and scripts.
+- [extension](extension): additional mode records and replay wrapper. The original recovery manifest references three administrative records omitted from distribution. The replay checks all 20 mode records.
+- [frozen](frozen), [recovery_source](recovery_source) and [pipeline](extension/pipeline): historical code and environment records for inspection. The original evaluator and the numerical recovery implementation are distinct. Historical environment pins concern the original computations.
+- [Release notes](release/NOTES.md): provenance, manifest boundaries and limitations. Older README files describe earlier snapshots; this root README governs this version.
+
+## Citation and reuse
+
+Sadri, B. BiSPM: Evaluating behavioral probes for model recovery in associative interference (version 1.0.0). Research software and simulated data. See [CITATION.cff](CITATION.cff).
+
+Original software is licensed under [MIT](LICENSE). Simulated data, results and documentation are licensed under [CC BY 4.0](release/DATA_LICENSE.md). See the data license for file boundaries and attribution.

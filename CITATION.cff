@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the BiSPM software or simulated data."
+type: software
+title: "BiSPM: Evaluating behavioral probes for model recovery in associative interference"
+authors:
+  - family-names: Sadri
+    given-names: Behzad
+    affiliation: "Independent researcher, Montreal, Canada"
+version: "1.0.0"
+repository-code: "https://github.com/SadriResearch/BiSPM"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - associative interference
+  - model recovery
+  - synaptic plasticity
+  - simulation
