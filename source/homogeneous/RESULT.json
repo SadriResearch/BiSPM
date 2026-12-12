@@ -1,0 +1,59 @@
+{
+  "losses": {
+    "standard": 1.0932970091990744,
+    "S": 0.9860490585709747,
+    "D": 0.8574652182958808,
+    "C10": 0.8399709047837244,
+    "SD": 0.8315303825611076,
+    "SC10": 0.7666824682498112,
+    "DC10": 0.6641700077384136,
+    "joint": 0.6433336282031848,
+    "repeated": 0.8034458323534384,
+    "broader": 0.3976348687238455,
+    "best_single": 0.8399709047837244,
+    "nonlinear_joint": 0.5685105548963765,
+    "benchmark": 0.3976348687238455
+  },
+  "intervals": {
+    "standard_joint": [
+      0.3881954572017046,
+      0.5140857209327292
+    ],
+    "single_joint": [
+      0.15862716930209841,
+      0.23603873723405064
+    ],
+    "repeated_joint": [
+      0.12188499785212373,
+      0.19723429715690471
+    ],
+    "standard_benchmark": [
+      0.6365372438431914,
+      0.7584998504286583
+    ]
+  },
+  "R_interval": [
+    0.3665707355247715,
+    0.45274447251983585
+  ],
+  "K_interval_conditional": [
+    0.5951546836409881,
+    0.6935496434314244
+  ],
+  "K_undefined_fraction": 0.0,
+  "conditional_on_fitted_predictions": true,
+  "gate": {
+    "R": 0.4115655464250496,
+    "K": 0.646813093333648,
+    "conditions": {
+      "standard": true,
+      "single": true,
+      "repeated": true,
+      "retention": false
+    },
+    "computational_pass": false,
+    "G2_pass": false,
+    "literature_pass": false,
+    "stage_B_authorized": false
+  }
+}

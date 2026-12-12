@@ -1,0 +1,126 @@
+{
+  "version": "0.5.7-implementation",
+  "specification": "docs/BiSPM_Measurement_Specification_Draft_0_5_0.docx",
+  "models": [
+    "M1",
+    "M2",
+    "M3",
+    "M3b",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "domains": {
+    "theta_d": [
+      0.2,
+      0.4
+    ],
+    "theta_p": [
+      0.6,
+      0.8
+    ],
+    "eta_d": [
+      0.02,
+      0.15
+    ],
+    "eta_p": [
+      0.05,
+      0.2
+    ],
+    "sigma": [
+      0.02,
+      0.12
+    ],
+    "rho": [
+      0.35,
+      0.85
+    ],
+    "decay": [
+      0.002,
+      0.03
+    ],
+    "capacity": [
+      1.0,
+      1.6
+    ],
+    "phi": [
+      0.02,
+      0.3
+    ],
+    "pbg": [
+      0.02,
+      0.15
+    ]
+  },
+  "master_seed": 505001,
+  "bootstrap_seeds": [
+    20260925,
+    20260926
+  ],
+  "uniform_vectors": 256,
+  "participants": 60,
+  "bootstrap_resamples": 5000,
+  "initial_weight": 0.05,
+  "initial_match": 1.0,
+  "acquisition_events": 20,
+  "horizon": 100,
+  "events_per_block": 10,
+  "responses_per_block": 20,
+  "correct_per_block": 17,
+  "consecutive_blocks": 2,
+  "retention_ticks": 12,
+  "similar_input": 0.75,
+  "dissimilar_input": 0.05,
+  "background_input": 0.25,
+  "gain": 6.5,
+  "omission_logit": 0.15,
+  "lapse": 0.02,
+  "readout_sigma": 0.05,
+  "jitter_cv": 0.1,
+  "bounds_tolerance": 1e-12,
+  "accuracy_minimum": 0.85,
+  "crossing_minimum": 0.95,
+  "baseline_spread_maximum": 0.02,
+  "ltd_occupancy_minimum": 0.05,
+  "potentiation_occupancy_maximum": 0.5,
+  "feasible_episode_minimum": 0.05,
+  "control_probabilities": [
+    0.3333333333333333,
+    0.5,
+    0.85,
+    0.95
+  ],
+  "control_sequences": 10000,
+  "control_error_tolerance": 0.02,
+  "descriptive_saturation_epsilon": 1e-08,
+  "descriptive_sustained_potentiation_fraction": 0.5,
+  "base_draws": 256,
+  "repeats": 10,
+  "primary_mode": "heterogeneous",
+  "split_seed": 505002,
+  "bootstrap_seed": 505003,
+  "control_seed": 505004,
+  "inner_seed": 505100,
+  "forest_seed": 505200,
+  "C_grid": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "leaf_grid": [
+    1,
+    5,
+    20
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "forest_trees": 500,
+  "probability_floor": 1e-06,
+  "improvement_min": 0.1,
+  "retention_min": 0.7,
+  "evaluation_annex": "docs/BiSPM_Evaluation_Annex_Draft_0_5_0.docx",
+  "accepted_decision": "docs/BiSPM_A1_and_Degeneracy_Decision_Draft_0_5_4.docx",
+  "definition_record": "DEFINITION_RECORD.json"
+}

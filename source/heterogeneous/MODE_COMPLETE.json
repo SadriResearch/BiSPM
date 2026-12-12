@@ -1,0 +1,17 @@
+{
+  "mode": "heterogeneous",
+  "primary": true,
+  "evidence_kind": "instrumented_runtime",
+  "files_sha256": {
+    "RESULT.json": "d93a2c345125a4a8f0806429a4f8db27e9d0ebe9f2bb0b637b710245329880da",
+    "INDEXED_WINDOWS.json": "1b763f824bff42802c0e3b45861ea24b4067f5aa9c1e030363711341d1039456",
+    "INDEXED_REGIONS.json": "6c0e8d92141fbadbaac1ac1f68d336760fa087e7b2cc9401e3677246827780fe",
+    "predictions.npz": "5293ec1241a48f1d75c1aa592dd27435f6a6427839a0a707545e790e3441c122",
+    "FOLDS_USED.json": "56f078843cab78869e0a4492f629b076c7d099402ae99ec7da0957029ae599c4",
+    "ROW_KEYS.json": "72412daee854cfb49ee074afb98dc5be723c040aa4765c20f581067a537f05d7",
+    "FIT_AUDIT.json": "91afa14eb666642be0026e75d0b8380e1a0338f7704bfe332069469675ed8d4e",
+    "CONFUSION.json": "a76d806473be29965433294653649d4634c4b6e9db0c32f3b0daecbab07ef801",
+    "behavioral_features.npz": "67788734d7ddd3658417fc41db356fb5ce83c4fb3d95a5e853b8697558fc9356"
+  },
+  "authorization_scope": "see parent F1.json for scientific runs; fabricated fixtures confer no authority"
+}
