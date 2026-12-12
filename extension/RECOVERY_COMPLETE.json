@@ -1,0 +1,31 @@
+{
+  "candidate_sha256": "801471dd7c1fadb73bd2a754fde89d6e434d72512f69ba82c75eec50a28ff337",
+  "files_sha256": {
+    "COMPLETE.json": "d23e4a937bc9d5a6745b5a294da07a8b74c10a7715affad651105b219d6eec85",
+    "F1.json": "b65dd86c8fe7d323460865ee7c4424a316a1cc78adea27c08e9d0b36dd0ac74d",
+    "FIT_TELEMETRY.jsonl": "67084fa69b03e95ccf9ea0d0d8c55a175d0374f1a54574a72590e5cabe2778cc",
+    "heterogeneous/CONFUSION.json": "a76d806473be29965433294653649d4634c4b6e9db0c32f3b0daecbab07ef801",
+    "heterogeneous/FIT_AUDIT.json": "91afa14eb666642be0026e75d0b8380e1a0338f7704bfe332069469675ed8d4e",
+    "heterogeneous/FOLDS_USED.json": "56f078843cab78869e0a4492f629b076c7d099402ae99ec7da0957029ae599c4",
+    "heterogeneous/INDEXED_REGIONS.json": "6c0e8d92141fbadbaac1ac1f68d336760fa087e7b2cc9401e3677246827780fe",
+    "heterogeneous/INDEXED_WINDOWS.json": "1b763f824bff42802c0e3b45861ea24b4067f5aa9c1e030363711341d1039456",
+    "heterogeneous/MODE_COMPLETE.json": "d3e8ad809c5c65e2641013037be2f0cfd931a0e9991c66bda73b8daaa0b6db2f",
+    "heterogeneous/RESULT.json": "d93a2c345125a4a8f0806429a4f8db27e9d0ebe9f2bb0b637b710245329880da",
+    "heterogeneous/ROW_KEYS.json": "72412daee854cfb49ee074afb98dc5be723c040aa4765c20f581067a537f05d7",
+    "heterogeneous/behavioral_features.npz": "67788734d7ddd3658417fc41db356fb5ce83c4fb3d95a5e853b8697558fc9356",
+    "heterogeneous/predictions.npz": "5293ec1241a48f1d75c1aa592dd27435f6a6427839a0a707545e790e3441c122",
+    "homogeneous/CONFUSION.json": "e9335aad143f6f3d8ced018b478e206a1afade26fa07368b68d6da134c1942a1",
+    "homogeneous/FIT_AUDIT.json": "90a0330ab29dcdff05ddf42ead8dd6d73fef26b9b3dcb919edbacac60290f7d7",
+    "homogeneous/FOLDS_USED.json": "56f078843cab78869e0a4492f629b076c7d099402ae99ec7da0957029ae599c4",
+    "homogeneous/INDEXED_REGIONS.json": "4343562bc2457e99b1f744f7129c731bf6221177fb89d205b7805d12b5286858",
+    "homogeneous/INDEXED_WINDOWS.json": "25ae72f7b73782837a045960c3cf994d2530f91f3181233b10667c195588fdac",
+    "homogeneous/MODE_COMPLETE.json": "64d6ec65d7a99d1b5a742e69d285060622531835551be9d6f87d26928fceee4c",
+    "homogeneous/RESULT.json": "bb7b514a99fd30e68007764f54ac410b3053fe54b821f5e1085f96b9c964ff84",
+    "homogeneous/ROW_KEYS.json": "72412daee854cfb49ee074afb98dc5be723c040aa4765c20f581067a537f05d7",
+    "homogeneous/behavioral_features.npz": "158ae47b4d9fa6ec58eadedbcea9ea6000fb4a8e595958ae0171be670ca0807a",
+    "homogeneous/predictions.npz": "1a56bcb279433b384937505c2a9468d6146b0980d3e6395e8d09dcc105d25591"
+  },
+  "no_generation": true,
+  "original_attempt_preserved": true,
+  "lock_retained_as_single_use_record": true
+}

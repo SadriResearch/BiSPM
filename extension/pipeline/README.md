@@ -1,0 +1,3 @@
+# BiSPM | Original pipeline source snapshot
+
+Private review, incomplete. Unmodified Python files from the F0 driver, F1 entry and numerical recovery runner. Paths relative to M_L_WP. SHA256.json covers these Python files only. The F0 release includes historical archive code; see preparation/release/bispm for the model. This snapshot omits original inputs, approvals and output records; it cannot independently run the frozen workflow. Do not bypass verification or overwrite historical runs. Use the existing repository root verify.py and reproduce.py for saved prediction analysis. The primary retention criterion was not met.
